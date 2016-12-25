@@ -15,3 +15,6 @@ This simple project uses an Arduino Nano to control a radiator. In a first appro
 
 ## Schema
 
+## Libraries
+
+In order to use the DS18B20 temperature sensor, it is needed to import the DallasTemperature and OneWire libraries.
