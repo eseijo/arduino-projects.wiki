@@ -11,6 +11,7 @@ This simple project uses an Arduino Nano to control a radiator. In a first appro
 * 1 x 10KΩ resistor.
 * 1 x 1KΩ resistor.
 * 1 x 12v relay.
+* 1 x 12v power supply.
 
 ## Schema
 
